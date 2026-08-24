@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Menu, LogOut, Settings } from 'lucide-react'
-import Sidebar from './Sidebar'
-import Header from './Header'
+import Sidebar from './Sidebar.tsx'
+import Header from './Header.tsx'
 
 interface LayoutProps {
   children: React.ReactNode

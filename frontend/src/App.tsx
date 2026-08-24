@@ -1,13 +1,13 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
-import Layout from './components/Layout'
-import Dashboard from './pages/Dashboard'
-import DeviceManagement from './pages/DeviceManagement'
-import NetworkConfig from './pages/NetworkConfig'
-import Security from './pages/Security'
-import Monitoring from './pages/Monitoring'
-import AIAssistant from './pages/AIAssistant'
-import Automation from './pages/Automation'
-import Topology from './pages/Topology'
+import Layout from './components/Layout.tsx'
+import Dashboard from './pages/Dashboard.tsx'
+import DeviceManagement from './pages/DeviceManagement.tsx'
+import NetworkConfig from './pages/NetworkConfig.tsx'
+import Security from './pages/Security.tsx'
+import Monitoring from './pages/Monitoring.tsx'
+import AIAssistant from './pages/AIAssistant.tsx'
+import Automation from './pages/Automation.tsx'
+import Topology from './pages/Topology.tsx'
 
 function App() {
   return (
