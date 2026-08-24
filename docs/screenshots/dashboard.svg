@@ -1,0 +1,100 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="680" rx="16" fill="#0b1120"/>
+  <rect x="0" y="0" width="1200" height="60" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="28" cy="30" r="6" fill="#ef4444"/>
+  <circle cx="48" cy="30" r="6" fill="#f59e0b"/>
+  <circle cx="68" cy="30" r="6" fill="#10b981"/>
+  <text x="100" y="35" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="bold">NexusNOC Operations Center</text>
+  <rect x="330" y="18" width="120" height="24" rx="12" fill="#0284c7" fill-opacity="0.2" stroke="#0ea5e9" stroke-opacity="0.4"/>
+  <circle cx="345" cy="30" r="4" fill="#38bdf8"/>
+  <text x="358" y="35" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600">AI Agent Active</text>
+  
+  <!-- Sidebar -->
+  <rect x="0" y="60" width="220" height="620" fill="#0f172a" stroke="#1e293b"/>
+  <rect x="16" y="80" width="188" height="38" rx="8" fill="#0284c7"/>
+  <text x="50" y="104" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">Dashboard</text>
+  <text x="50" y="148" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Devices (12)</text>
+  <text x="50" y="192" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Network Config</text>
+  <text x="50" y="236" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Topology Map</text>
+  <text x="50" y="280" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Monitoring</text>
+  <text x="50" y="324" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13">AI Assistant</text>
+
+  <!-- KPI Cards -->
+  <g transform="translate(240, 80)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="220" height="100" rx="12" fill="#1e293b" stroke="#334155"/>
+    <text x="16" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600">NETWORK HEALTH</text>
+    <text x="16" y="68" fill="#10b981" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="bold">99.4%</text>
+    <text x="96" y="68" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Optimal</text>
+    <rect x="16" y="82" width="188" height="4" rx="2" fill="#334155"/>
+    <rect x="16" y="82" width="175" height="4" rx="2" fill="#10b981"/>
+
+    <!-- Card 2 -->
+    <rect x="238" y="0" width="220" height="100" rx="12" fill="#1e293b" stroke="#334155"/>
+    <text x="254" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600">MANAGED NODES</text>
+    <text x="254" y="68" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="bold">12</text>
+    <text x="290" y="68" fill="#10b981" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">● 12 Online</text>
+
+    <!-- Card 3 -->
+    <rect x="476" y="0" width="220" height="100" rx="12" fill="#1e293b" stroke="#334155"/>
+    <text x="492" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600">AVG LATENCY / LOSS</text>
+    <text x="492" y="68" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="bold">4.8 <tspan font-size="14" font-weight="normal" fill="#94a3b8">ms</tspan></text>
+    <text x="492" y="88" fill="#10b981" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">0.0% packet drop rate</text>
+
+    <!-- Card 4 -->
+    <rect x="714" y="0" width="220" height="100" rx="12" fill="#1e293b" stroke="#334155"/>
+    <text x="730" y="28" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600">ACTIVE ALERTS</text>
+    <text x="730" y="68" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="bold">0</text>
+    <text x="755" y="68" fill="#10b981" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">All Systems Normal</text>
+  </g>
+
+  <!-- Traffic Chart & Auto Discovery Grid -->
+  <g transform="translate(240, 200)">
+    <!-- Traffic Chart Box -->
+    <rect x="0" y="0" width="600" height="260" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="20" y="32" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="bold">Live Traffic &amp; Bandwidth Telemetry</text>
+    <text x="20" y="48" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Aggregated WAN/LAN Throughput (Mbps)</text>
+    
+    <!-- Chart Grid Lines -->
+    <path d="M 50 80 L 560 80 M 50 130 L 560 130 M 50 180 L 560 180 M 50 230 L 560 230" stroke="#334155" stroke-width="1" stroke-dasharray="3 3"/>
+    <!-- Area Curves -->
+    <path d="M 50 210 Q 150 120, 250 170 T 400 90 T 560 130 L 560 230 L 50 230 Z" fill="#0284c7" fill-opacity="0.25"/>
+    <path d="M 50 210 Q 150 120, 250 170 T 400 90 T 560 130" stroke="#0ea5e9" stroke-width="2.5" fill="none"/>
+    <path d="M 50 220 Q 150 160, 250 190 T 400 130 T 560 160 L 560 230 L 50 230 Z" fill="#10b981" fill-opacity="0.2"/>
+    <path d="M 50 220 Q 150 160, 250 190 T 400 130 T 560 160" stroke="#10b981" stroke-width="2.5" fill="none"/>
+
+    <!-- Discovery Box -->
+    <rect x="620" y="0" width="314" height="260" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="640" y="32" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="bold">Auto-Discovery Scanner</text>
+    <text x="640" y="48" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Cisco, MikroTik, Juniper Fingerprinting</text>
+    <rect x="640" y="75" width="274" height="36" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="652" y="98" fill="#e2e8f0" font-family="monospace" font-size="12">192.168.1.0/24</text>
+    <rect x="640" y="125" width="274" height="40" rx="8" fill="#0284c7"/>
+    <text x="710" y="150" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="bold">⚡ Run Discovery Scan</text>
+    <text x="640" y="195" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">✓ Discovered 12 Active Nodes</text>
+    <text x="640" y="215" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">SSH, SNMP &amp; RouterOS API Checked</text>
+  </g>
+
+  <!-- Lower AI & Audit Row -->
+  <g transform="translate(240, 480)">
+    <rect x="0" y="0" width="460" height="170" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="20" y="28" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="bold">✦ Autonomous AI Recommendations</text>
+    <rect x="16" y="45" width="428" height="48" rx="8" fill="#1e293b"/>
+    <text x="28" y="65" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Optimize OSPF Hello/Dead intervals on Backbone</text>
+    <text x="28" y="82" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">Reduces convergence delay by 60% on MikroTik-CCR2004</text>
+    
+    <rect x="16" y="102" width="428" height="48" rx="8" fill="#1e293b"/>
+    <text x="28" y="122" fill="#f87171" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Disable Telnet (23) &amp; Enforce SSH Access-Class</text>
+    <text x="28" y="139" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10">Security baseline compliance on Cisco Catalyst Switch</text>
+
+    <!-- Audit Logs -->
+    <rect x="474" y="0" width="460" height="170" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="494" y="28" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="bold">Recent Audit &amp; Deployment Activity</text>
+    <text x="494" y="60" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">● DEPLOY_VLAN 20 (Management) on Core-Cisco-C9300</text>
+    <text x="860" y="60" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold">SUCCESS</text>
+    <text x="494" y="92" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">● BACKUP_CONFIG Checkpoint saved for MikroTik-Edge</text>
+    <text x="860" y="92" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold">SUCCESS</text>
+    <text x="494" y="124" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">● DISCOVERY_SCAN Subnet 192.168.1.0/24 (12 Hosts Identified)</text>
+    <text x="860" y="124" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold">SUCCESS</text>
+  </g>
+</svg>

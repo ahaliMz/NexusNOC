@@ -8,7 +8,7 @@
 [![React](https://img.shields.io/badge/React-18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 
 **An enterprise-grade, AI-driven network management & automation platform with multi-vendor support (Cisco, MikroTik, Juniper, Huawei, Fortinet), automated discovery, no-CLI visual configuration suite, real-time telemetry, and safe 1-click rollback deployment.**
 
@@ -18,26 +18,16 @@
 
 ---
 
-## 📸 Platform Interface & Live Dashboards
+## 📸 Platform Previews & Live Screenshots
 
-```
-+---------------------------------------------------------------------------------------------------------+
-|  NexusNOC Operations Center                [AI Agent Active 🟢]                [ Refresh ] [ Ask AI ]  |
-+---------------------------------------------------------------------------------------------------------+
-|  [ Network Health: 99.4% ]   [ Managed Nodes: 12 Online ]   [ Avg Latency: 4.8 ms ]   [ Alerts: 0 ]    |
-+---------------------------------------------------------------------------------------------------------+
-|  LIVE TRAFFIC & BANDWIDTH TELEMETRY                          AUTO-DISCOVERY SCANNER                     |
-|  100M |      /\  /\                                          Target Subnet: [ 192.168.1.0/24 ]          |
-|   50M |  /\ /  \/  \    Ingress (Blue)                       Fingerprint: SSH, SNMP, RouterOS API       |
-|    0M +-------------    Egress (Green)                       [ ⚡ Run Multi-Vendor Discovery Scan ]     |
-+---------------------------------------------------------------------------------------------------------+
-|  UNIVERSAL 12-MODULE CONFIGURATION HUB                       REAL-TIME CLI TRANSLATION                  |
-|  [System] [WAN] [VLAN] [DHCP] [NAT] [OSPF/BGP] [QoS]         Cisco IOS / MikroTik RouterOS / Junos      |
-|  VLAN ID: [ 20 ]  Name: [ MANAGEMENT_VLAN ]                  $ /interface vlan add vlan-id=20           |
-|  Gateway: [ 192.168.20.1 ]  Subnet: [ 255.255.255.0 ]        $ /ip address add address=192.168.20.1/24  |
-|  [ ⚡ Deploy Configuration to Router ]                        [ 🔄 Automated Rollback Plan Stored ]     |
-+---------------------------------------------------------------------------------------------------------+
-```
+### 1. Operations Center Dashboard & Real-Time Telemetry
+![NexusNOC Operations Center Dashboard](./docs/screenshots/dashboard.svg)
+
+### 2. Universal 12-Module Router Configuration Suite (No-CLI Visual Hub)
+![NexusNOC 12-Module Configuration Suite](./docs/screenshots/network_config.svg)
+
+### 3. Visual Network Topology Map & Interactive Node Inspector
+![NexusNOC Visual Network Topology Map](./docs/screenshots/topology.svg)
 
 ---
 

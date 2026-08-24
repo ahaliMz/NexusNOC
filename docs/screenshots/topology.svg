@@ -1,0 +1,100 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="680" rx="16" fill="#0b1120"/>
+  <rect x="0" y="0" width="1200" height="60" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="28" cy="30" r="6" fill="#ef4444"/>
+  <circle cx="48" cy="30" r="6" fill="#f59e0b"/>
+  <circle cx="68" cy="30" r="6" fill="#10b981"/>
+  <text x="100" y="35" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="bold">NexusNOC — Visual Network Topology Map &amp; Inspector</text>
+  
+  <!-- Topology Canvas -->
+  <g transform="translate(20, 75)">
+    <rect x="0" y="0" width="800" height="585" rx="12" fill="#020617" stroke="#1e293b"/>
+
+    <!-- Connections Lines -->
+    <line x1="400" y1="70" x2="400" y2="150" stroke="#334155" stroke-width="2" stroke-dasharray="4 2"/>
+    <line x1="400" y1="180" x2="250" y2="280" stroke="#334155" stroke-width="2"/>
+    <line x1="400" y1="180" x2="550" y2="280" stroke="#334155" stroke-width="2"/>
+    <line x1="250" y1="310" x2="160" y2="420" stroke="#334155" stroke-width="2"/>
+    <line x1="250" y1="310" x2="340" y2="420" stroke="#334155" stroke-width="2"/>
+    <line x1="550" y1="310" x2="550" y2="420" stroke="#334155" stroke-width="2"/>
+    <line x1="550" y1="310" x2="680" y2="420" stroke="#334155" stroke-width="2"/>
+
+    <!-- WAN Gateway Node -->
+    <rect x="325" y="35" width="150" height="44" rx="10" fill="#1e293b" stroke="#0ea5e9" stroke-width="2"/>
+    <circle cx="460" cy="45" r="4" fill="#10b981"/>
+    <text x="400" y="55" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold">ISP Gateway (WAN)</text>
+    <text x="400" y="70" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9.5">203.0.113.1</text>
+
+    <!-- Firewall Node -->
+    <rect x="325" y="145" width="150" height="44" rx="10" fill="#1e293b" stroke="#334155"/>
+    <circle cx="460" cy="155" r="4" fill="#10b981"/>
+    <text x="400" y="165" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold">HQ-FortiGate-60F</text>
+    <text x="400" y="180" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9.5">192.168.1.254</text>
+
+    <!-- Core Cisco Node (Selected) -->
+    <rect x="175" y="265" width="150" height="48" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="310" cy="275" r="4" fill="#10b981"/>
+    <text x="250" y="287" text-anchor="middle" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold">Core-Cisco-C9300</text>
+    <text x="250" y="303" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9.5">192.168.1.1</text>
+
+    <!-- MikroTik CCR Node -->
+    <rect x="475" y="265" width="150" height="48" rx="10" fill="#1e293b" stroke="#334155"/>
+    <circle cx="610" cy="275" r="4" fill="#10b981"/>
+    <text x="550" y="287" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold">MikroTik-CCR2004</text>
+    <text x="550" y="303" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="9.5">192.168.1.2</text>
+
+    <!-- Distribution Switches & Access Points -->
+    <rect x="85" y="415" width="145" height="42" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="157" y="434" text-anchor="middle" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600">Dist-Switch-01</text>
+    <text x="157" y="448" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="9">192.168.10.2</text>
+
+    <rect x="265" y="415" width="145" height="42" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="337" y="434" text-anchor="middle" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600">Dist-Switch-02</text>
+    <text x="337" y="448" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="9">192.168.20.2</text>
+
+    <rect x="475" y="415" width="145" height="42" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="547" y="434" text-anchor="middle" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600">Juniper-SRX300</text>
+    <text x="547" y="448" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="9">192.168.30.1</text>
+
+    <rect x="635" y="415" width="145" height="42" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="707" y="434" text-anchor="middle" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600">UniFi-AP-Pro</text>
+    <text x="707" y="448" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="9">192.168.40.10</text>
+  </g>
+
+  <!-- Right: Node Inspector -->
+  <g transform="translate(835, 75)">
+    <rect x="0" y="0" width="345" height="585" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="20" y="32" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="bold">Node Inspector</text>
+    <rect x="250" y="16" width="75" height="22" rx="6" fill="#10b981" fill-opacity="0.2" stroke="#10b981"/>
+    <text x="268" y="31" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold">ONLINE</text>
+
+    <!-- Node Card -->
+    <rect x="16" y="55" width="313" height="60" rx="8" fill="#1e293b"/>
+    <text x="28" y="80" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="bold">Core-Cisco-C9300</text>
+    <text x="28" y="98" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Cisco Catalyst 9300-24T (IOS-XE 17.3.3)</text>
+
+    <!-- Telemetry Table -->
+    <g transform="translate(16, 130)" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">
+      <rect x="0" y="0" width="313" height="34" rx="6" fill="#1e293b" fill-opacity="0.5"/>
+      <text x="12" y="22" fill="#94a3b8">Management IP</text><text x="210" y="22" fill="#38bdf8" font-family="monospace">192.168.1.1</text>
+
+      <rect x="0" y="42" width="313" height="34" rx="6" fill="#1e293b" fill-opacity="0.5"/>
+      <text x="12" y="64" fill="#94a3b8">Uplink Throughput</text><text x="200" y="64" fill="#34d399" font-weight="bold">10G SFP+ (Up)</text>
+
+      <rect x="0" y="84" width="313" height="34" rx="6" fill="#1e293b" fill-opacity="0.5"/>
+      <text x="12" y="106" fill="#94a3b8">Active Routing</text><text x="190" y="106" fill="#e2e8f0">OSPF Area 0, BGP</text>
+
+      <rect x="0" y="126" width="313" height="34" rx="6" fill="#1e293b" fill-opacity="0.5"/>
+      <text x="12" y="148" fill="#94a3b8">Trunked VLANs</text><text x="195" y="148" fill="#e2e8f0">10, 20, 30, 99</text>
+
+      <rect x="0" y="168" width="313" height="34" rx="6" fill="#1e293b" fill-opacity="0.5"/>
+      <text x="12" y="190" fill="#94a3b8">CPU Utilization</text><text x="260" y="190" fill="#e2e8f0">18%</text>
+
+      <rect x="0" y="210" width="313" height="34" rx="6" fill="#1e293b" fill-opacity="0.5"/>
+      <text x="12" y="232" fill="#94a3b8">Ping Response</text><text x="245" y="232" fill="#38bdf8" font-family="monospace">4.2 ms</text>
+    </g>
+
+    <rect x="16" y="400" width="313" height="40" rx="8" fill="#0284c7"/>
+    <text x="75" y="425" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="bold">Configure in 12-Module Hub →</text>
+  </g>
+</svg>
